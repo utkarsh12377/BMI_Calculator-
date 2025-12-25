@@ -151,7 +151,7 @@ This project is licensed under the ISC License.
 
 ## 👥 Authors
 
-- **Your Name** - *Initial work* - [Your GitHub](https://github.com/your-username)
+- **Utkarsh Vats** - *Initial work* - [utkarsh12377](https://github.com/utkarsh12377)
 
 ## 🙏 Acknowledgments
 
